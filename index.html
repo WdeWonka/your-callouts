@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CODM Callouts 🎀</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="header-inner">
+        <div class="header-badge">🎀</div>
+        <h1>CODM <span>Callouts</span></h1>
+        <p class="subtitle">Aprende los puntos de cada mapa ✨</p>
+      </div>
+      <div class="blobs">
+        <div class="blob b1"></div>
+        <div class="blob b2"></div>
+        <div class="blob b3"></div>
+      </div>
+    </header>
+
+    <!-- SEARCH -->
+    <div class="search-wrap">
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="searchInput" placeholder="Buscar mapa..." />
+      </div>
+    </div>
+
+    <!-- GRID -->
+    <main>
+      <div class="maps-grid" id="mapsGrid"></div>
+      <p class="no-results" id="noResults" style="display: none">
+        No encontré ese mapa 😢
+      </p>
+    </main>
+
+    <!-- MODAL -->
+    <div class="modal-overlay" id="modalOverlay">
+      <div class="modal" id="modal">
+        <button class="modal-close" id="modalClose">✕</button>
+        <div class="modal-header">
+          <div class="modal-badge">📍</div>
+          <h2 id="modalTitle"></h2>
+        </div>
+        <div class="modal-img-wrap" id="modalImgWrap">
+          <img id="modalImg" src="" alt="" draggable="false" />
+          <div class="zoom-hint">
+            🤏 Pellizca o usa la rueda para hacer zoom
+          </div>
+        </div>
+        <div class="zoom-controls">
+          <button id="zoomOut">−</button>
+          <span id="zoomLevel">100%</span>
+          <button id="zoomIn">+</button>
+          <button id="zoomReset">↺</button>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>
+        Hecho con 💗 para aprender callouts de wonka <br />
+        feliz aniversario
+      </p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
